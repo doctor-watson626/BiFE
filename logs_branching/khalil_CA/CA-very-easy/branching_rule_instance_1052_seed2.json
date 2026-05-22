@@ -1,0 +1,20 @@
+{
+    "instance": "/path/to/data/D-MIPLIB-instances/CA-very-easy/test//instance_1052.mps",
+    "seed": 2,
+    "eva_type": "branching_rule",
+    "result": {
+        "seed": 2,
+        "nnodes": 397,
+        "nLP_iterations": 22958,
+        "max_depth": 30,
+        "status": "optimal",
+        "gap": 0.0,
+        "primal_bound": 7177.55556123229,
+        "dual_bound": 7177.55556123229,
+        "primaldualintegral": 32.22419776381608,
+        "scip_solve_time": 2.775627,
+        "scip_presolve_time": 0.0184,
+        "opt_time_process": 2.759146040000001,
+        "opt_time_wallclock": 2.7820184230804443
+    }
+}

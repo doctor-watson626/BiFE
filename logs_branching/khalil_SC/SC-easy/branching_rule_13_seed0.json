@@ -1,0 +1,20 @@
+{
+    "instance": "/path/to/data/D-MIPLIB-instances/SC-easy/test//13.lp",
+    "seed": 0,
+    "eva_type": "branching_rule",
+    "result": {
+        "seed": 0,
+        "nnodes": 145,
+        "nLP_iterations": 12489,
+        "max_depth": 11,
+        "status": "optimal",
+        "gap": 0.0,
+        "primal_bound": 245.0,
+        "dual_bound": 245.0,
+        "primaldualintegral": 67.49069665336899,
+        "scip_solve_time": 4.291813,
+        "scip_presolve_time": 0.054757,
+        "opt_time_process": 4.295955845,
+        "opt_time_wallclock": 4.307549953460693
+    }
+}

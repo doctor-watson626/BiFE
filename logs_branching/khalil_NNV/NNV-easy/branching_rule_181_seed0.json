@@ -1,0 +1,21 @@
+{
+    "instance": "/data/D-MIPLIB-instances/NNV-easy/test/181.lp",
+    "seed": 0,
+    "eva_type": "branching_rule",
+    "result": {
+        "seed": 0,
+        "nnodes": 0,
+        "nLP_iterations": 0,
+        "max_depth": -1,
+        "status": "infeasible",
+        "gap": 0.0,
+        "primal_bound": -1e+20,
+        "dual_bound": 1e+20,
+        "primaldualintegral": 0.0,
+        "scip_solve_time": 0.608785,
+        "scip_presolve_time": 0.561615,
+        "opt_time_process": 0.7764579810000001,
+        "opt_time_wallclock": 0.7764444351196289,
+        "dual_integral": 0
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "instance": "/data/ml4co_instances_test/1_item_placement/test/item_placement_10036.mps.gz",
+    "seed": 1,
+    "eva_type": "branching_rule",
+    "result": {
+        "seed": 1,
+        "nnodes": 182701,
+        "nLP_iterations": 7327682,
+        "max_depth": 187,
+        "status": "timelimit",
+        "gap": 1e+20,
+        "primal_bound": 18.63911616999997,
+        "dual_bound": 0.0,
+        "primaldualintegral": 100000.0195,
+        "scip_solve_time": 1000.001473,
+        "scip_presolve_time": 0.038808999999999996,
+        "opt_time_process": 985.4282068299999,
+        "opt_time_wallclock": 1000.0117962360382,
+        "dual_integral": -0.0
+    }
+}

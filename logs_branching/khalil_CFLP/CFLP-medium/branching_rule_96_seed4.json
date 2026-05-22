@@ -1,0 +1,20 @@
+{
+    "instance": "/path/to/data/D-MIPLIB-instances/CFLP-medium/test//96.mps",
+    "seed": 4,
+    "eva_type": "branching_rule",
+    "result": {
+        "seed": 4,
+        "nnodes": 437,
+        "nLP_iterations": 79877,
+        "max_depth": 22,
+        "status": "optimal",
+        "gap": 0.0,
+        "primal_bound": 32966.867314223746,
+        "dual_bound": 32966.867314223746,
+        "primaldualintegral": 377.57677642817146,
+        "scip_solve_time": 59.176314,
+        "scip_presolve_time": 0.8058179999999999,
+        "opt_time_process": 59.21989699100004,
+        "opt_time_wallclock": 59.2775092124939
+    }
+}

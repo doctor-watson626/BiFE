@@ -1,0 +1,21 @@
+{
+    "instance": "/data/D-MIPLIB-instances/OTS-easy/test/46.lp",
+    "seed": 2,
+    "eva_type": "branching_rule",
+    "result": {
+        "seed": 2,
+        "nnodes": 13994,
+        "nLP_iterations": 260482,
+        "max_depth": 366,
+        "status": "optimal",
+        "gap": 0.0,
+        "primal_bound": 1250.4352529291882,
+        "dual_bound": 1250.4352529291882,
+        "primaldualintegral": 4101.43003122938,
+        "scip_solve_time": 663.630111,
+        "scip_presolve_time": 2.502193,
+        "opt_time_process": 663.0921969960002,
+        "opt_time_wallclock": 663.8012058734894,
+        "dual_integral": 0
+    }
+}

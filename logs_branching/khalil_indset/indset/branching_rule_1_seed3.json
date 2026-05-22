@@ -1,0 +1,20 @@
+{
+    "instance": "/path/to/data/D-MIPLIB-instances/indset/test//1.lp",
+    "seed": 3,
+    "eva_type": "branching_rule",
+    "result": {
+        "seed": 3,
+        "nnodes": 799,
+        "nLP_iterations": 63875,
+        "max_depth": 29,
+        "status": "optimal",
+        "gap": 0.0,
+        "primal_bound": 221.0,
+        "dual_bound": 221.0,
+        "primaldualintegral": 76.4531810878991,
+        "scip_solve_time": 10.756742,
+        "scip_presolve_time": 0.032882999999999996,
+        "opt_time_process": 10.708944191,
+        "opt_time_wallclock": 10.764321565628052
+    }
+}
