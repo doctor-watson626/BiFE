@@ -4,7 +4,7 @@ This repository contains the code for **BiFE**, a bi-fidelity evolutionary optim
 
 ## Attribution
 
-This codebase builds upon the [LLM4AD](https://github.com/Optima-CityU/LLM4AD) (Large Language Models for Algorithm Discovery) framework. We gratefully acknowledge the LLM4AD authors for providing a solid foundation for LLM-driven algorithm discovery.
+This codebase builds upon the LLM4AD (Large Language Models for Algorithm Discovery) framework. We gratefully acknowledge the LLM4AD authors for providing a solid foundation for LLM-driven algorithm discovery.
 
 ## Project Structure
 
