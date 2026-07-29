@@ -1,4 +1,4 @@
-# This file is part of the LLM4AD project (https://github.com/Optima-CityU/llm4ad).
+# This file is part of the LLM4AD project.
 # Last Revision: 2025/2/16
 #
 # ------------------------------- Copyright --------------------------------
@@ -13,8 +13,8 @@
 # Zhichao Lu, and Qingfu Zhang, "LLM4AD: A Platform for Algorithm Design 
 # with Large Language Model," arXiv preprint arXiv:2412.17287 (2024).
 # 
-# For inquiries regarding commercial use or licensing, please contact 
-# http://www.llm4ad.com/contact.html
+# For inquiries regarding commercial use or licensing, please contact the
+# LLM4AD maintainers.
 # --------------------------------------------------------------------------
 
 from __future__ import annotations
@@ -32,7 +32,7 @@ import transformers
 #     def __init__(self, host, key, model, timeout=60, **kwargs):
 #         """Https API
 #         Args:
-#             host   : host name. please note that the host name does not include 'https://'
+#             host   : host name. Please do not include the URI scheme.
 #             key    : API key.
 #             model  : LLM model name.
 #             timeout: API timeout.
@@ -117,7 +117,7 @@ import transformers
 #                 })
 #                 headers = {
 #                     'Authorization': f'Bearer {self._key}',
-#                     'User-Agent': 'Apifox/1.0.0 (https://apifox.com)',
+#                     'User-Agent': 'BiFE client',
 #                     'Content-Type': 'application/json'
 #                 }
 #                 conn.request('POST', '/v1/chat/completions', payload, headers)
@@ -151,7 +151,7 @@ class HttpsApi(LLM):
     def __init__(self, host, key, model, timeout=60, tokenizer_path=None, **kwargs):
         """Https API
         Args:
-            host   : host name. please note that the host name does not include 'https://'
+            host   : host name. Please do not include the URI scheme.
             key    : API key.
             model  : LLM model name.
             timeout: API timeout.
@@ -314,7 +314,7 @@ class HttpsApi(LLM):
                 })
                 headers = {
                     'Authorization': f'Bearer {self._key}',
-                    'User-Agent': 'Apifox/1.0.0 (https://apifox.com)',
+                    'User-Agent': 'BiFE client',
                     'Content-Type': 'application/json'
                 }
                 conn.request('POST', '/v1/chat/completions', payload, headers)
@@ -409,7 +409,7 @@ class HttpsApi(LLM):
     #             })
     #             headers = {
     #                 'Authorization': f'Bearer {self._key}',
-    #                 'User-Agent': 'Apifox/1.0.0 (https://apifox.com)',
+    #                 'User-Agent': 'BiFE client',
     #                 'Content-Type': 'application/json'
     #             }
     #             conn.request('POST', '/v1/chat/completions', payload, headers)
